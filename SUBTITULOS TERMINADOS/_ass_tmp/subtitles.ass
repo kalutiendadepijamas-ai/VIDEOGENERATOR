@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,50,&H00FFFFFF,&H0000D1FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,90,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.62,Default,,0,0,0,,{\k40}Ellas {\k54}preguntan\N{\k30}por {\k38}ti.
+Dialogue: 0,0:00:02.52,0:00:04.48,Default,,0,0,0,,{\k28}Yo {\k20}les {\k26}digo\N{\k20}que {\k20}te {\k82}perdí.
+Dialogue: 0,0:00:05.32,0:00:07.28,Default,,0,0,0,,{\k34}Todo {\k38}fue {\k38}culpa\N{\k86}mía.
+Dialogue: 0,0:00:08.26,0:00:10.00,Default,,0,0,0,,{\k10}Me {\k26}siento {\k34}tan\N{\k104}porquería.
+Dialogue: 0,0:00:15.97,0:00:18.35,Default,,0,0,0,,{\k56}Sácame {\k18}en {\k30}cara\N{\k38}que {\k26}eres {\k70}feliz.
+Dialogue: 0,0:00:22.33,0:00:25.27,Default,,0,0,0,,{\k26}Hasta {\k30}mi\N{\k58}guitarra {\k16}o {\k28}yo. {\k62}La {\k14}que
+Dialogue: 0,0:00:25.27,0:00:25.65,Default,,0,0,0,,{\k38}hablaba
+Dialogue: 0,0:00:25.65,0:00:26.03,Default,,0,0,0,,{\k38}mal
+Dialogue: 0,0:00:26.03,0:00:26.33,Default,,0,0,0,,{\k30}de
+Dialogue: 0,0:00:26.33,0:00:26.71,Default,,0,0,0,,{\k38}mí.
+Dialogue: 0,0:00:27.53,0:00:31.41,Default,,0,0,0,,{\k22}Le {\k30}dije {\k30}que\N{\k42}mala {\k138}mía. {\k54}Ella {\k54}razón
+Dialogue: 0,0:00:31.41,0:00:32.21,Default,,0,0,0,,{\k80}tenía.
